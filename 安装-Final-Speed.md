@@ -8,6 +8,7 @@
         sh /fs/restart.sh; tail -f /fs/server.log
 
 
-失效可至wayback machine上找
+失效可至wayback machine上找脚本和zip
 
         http://fs.d1sm.net/finalspeed/install_fs.sh
+        http://www.tcpspeed.com/tcpspeed/tcpspeed_server.zip
