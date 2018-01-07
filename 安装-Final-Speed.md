@@ -8,4 +8,6 @@
         sh /fs/restart.sh; tail -f /fs/server.log
 
 
-失效可至wayback machine上找 http://fs.d1sm.net/finalspeed/install_fs.sh
+失效可至wayback machine上找
+
+        http://fs.d1sm.net/finalspeed/install_fs.sh
