@@ -3,14 +3,16 @@
 
         source /etc/default/locale
 
+
         nano ~/.bashrc
+
 
         case $TERM in
              linux)LANG=C ;;
              *)LANG=ja_JP.UTF-8 ;;
         esac
         
-        以上内容添加到最后并保持
+        以上内容添加到最后并保存
 
 
         source ~/.bashrc
