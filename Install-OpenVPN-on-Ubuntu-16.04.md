@@ -1,5 +1,5 @@
 参考元
-https://www.rosehosting.com/blog/install-and-configure-openvpn-on-ubuntu-16-04/
+        https://www.rosehosting.com/blog/install-and-configure-openvpn-on-ubuntu-16-04/
 
 为配合Udp2raw + Udpspeeder
 
@@ -92,3 +92,7 @@ https://www.rosehosting.com/blog/install-and-configure-openvpn-on-ubuntu-16-04/
         -----END RSA PRIVATE KEY-----
         </key>
 
+
+设置以下路由后能连接外网
+
+        iptables -t nat -A POSTROUTING -s 10.222.2.0/24 -j SNAT --to-source 45.67.89.10
